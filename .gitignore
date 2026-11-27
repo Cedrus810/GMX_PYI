@@ -6,3 +6,10 @@ __pycache__/
 .pytest_cache/
 .zcode/
 /gmx_PyI/
+
+# Local agent notes (never published)
+researchd.plan.toml
+.commit_drafts/
+.zcode/
+CLAUDE.md
+CODE_GAPS_2026-11-20.md
